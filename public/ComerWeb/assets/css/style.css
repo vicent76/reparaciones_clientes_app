@@ -457,6 +457,144 @@ h1, h2, h3, h4, h5, h6 {
   }
 }
 
+/* Portada de la intranet */
+.portal-home {
+  --home-ink: #172b3b;
+  --home-muted: #526674;
+  --home-teal: #006a67;
+  --home-teal-dark: #00524f;
+  --home-font: "Segoe UI", system-ui, sans-serif;
+  color: var(--home-ink);
+  font-family: var(--home-font);
+}
+
+.portal-home :is(h1, h2, h3, h4, h5, h6, #header .logo, #hero .btn-get-started) {
+  font-family: var(--home-font);
+}
+
+.portal-home #header {
+  background: #fff;
+  border-bottom: 1px solid #d7e1e6;
+  padding: 16px 0;
+}
+
+.portal-home #header .logo {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+
+.portal-home #header .logo a {
+  color: var(--home-ink);
+}
+
+.portal-home #hero {
+  height: auto;
+  padding: clamp(88px, 12vw, 140px) 0 clamp(42px, 7vw, 86px);
+  background: linear-gradient(120deg, #f8fbfb 20%, #dcefeb 100%);
+  border-bottom: 1px solid #d7e1e6;
+  text-align: left;
+}
+
+.portal-home #hero .portal-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(20px, 5vw, 64px);
+  padding-top: 0;
+}
+
+.portal-home #hero h1 {
+  width: auto;
+  max-width: 17ch;
+  color: var(--home-ink);
+  font-size: clamp(30px, 4.7vw, 57px);
+  letter-spacing: -.045em;
+  line-height: 1.07;
+}
+
+.portal-home #hero p {
+  max-width: 45ch;
+  margin: 18px 0 0;
+  color: var(--home-muted);
+  font-size: clamp(15px, 2vw, 18px);
+  line-height: 1.55;
+}
+
+.portal-home #hero .btn-get-started,
+.portal-home .about .about-btn {
+  display: inline-block;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: 0;
+}
+
+.portal-home #hero .btn-get-started {
+  background: var(--home-teal);
+}
+
+.portal-home #hero .btn-get-started:hover {
+  background: var(--home-teal-dark);
+}
+
+.portal-home #hero .hero-img {
+  width: 100%;
+  max-width: 460px;
+  max-height: 310px;
+  margin: 0;
+  object-fit: contain;
+  justify-self: center;
+}
+
+.portal-home .about {
+  background: #192f40;
+}
+
+.portal-home .about .content h3 {
+  margin-bottom: 14px;
+  letter-spacing: -.025em;
+}
+
+.portal-home .about .content p,
+.portal-home .about .icon-box p {
+  color: #e2edf0;
+}
+
+.portal-home .about .icon-box i {
+  color: #a4e1d7;
+}
+
+.portal-home .section-bg {
+  background: #f2f6f7;
+}
+
+.portal-home .section-title h2 {
+  color: var(--home-ink);
+  letter-spacing: -.025em;
+}
+
+.portal-home .section-title h2::after,
+.portal-home .back-to-top {
+  background: var(--home-teal);
+}
+
+.portal-home a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+@media (max-width: 575px) {
+  .portal-home #hero .portal-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .portal-home #hero .hero-img {
+    max-height: 170px;
+  }
+}
+
 /*--------------------------------------------------------------
 # Sections General
 --------------------------------------------------------------*/
